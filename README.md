@@ -6,8 +6,7 @@ The Plant Nursery Management System is a CRUD-based web application designed to 
 ## Team Members
 
 - Dagala – Plant Inventory
-- Cabatingan – Customer Management
-- Lapad – Supplier Management
+- Cabatingan – Customer Management and Supplier Management
 - Murillo – Order Management & Dashboard
 
 ## Modules
